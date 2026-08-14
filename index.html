@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#071525">
+  <title>واقعیت افزوده | بیست و یکمین جشنواره قرآن، عترت و نماز</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
+</head>
+<body>
+  <div id="intro" class="screen">
+    <div class="glass intro-card">
+      <img src="assets/festival-logo.png" class="logo" alt="لوگوی جشنواره">
+      <div class="eyebrow">تجربه واقعیت افزوده</div>
+      <h1>بیست‌ویکمین جشنواره<br>قرآن، عترت و نماز</h1>
+      <p>آموزش و پرورش ناحیه یک اهواز</p>
+      <button id="startBtn">شروع تجربه AR</button>
+      <div class="hint">دوربین را پس از شروع، مقابل پوستر نهایی بگیرید.</div>
+    </div>
+  </div>
+
+  <div id="loading" class="screen hidden">
+    <div class="glass status-card">
+      <div class="spinner"></div>
+      <h2 id="loadingTitle">در حال آماده‌سازی واقعیت افزوده</h2>
+      <p id="loadingText">برای اولین اجرا، تصویر پوستر در همین مرورگر پردازش می‌شود.</p>
+      <div class="progress"><span id="progressBar"></span></div>
+    </div>
+  </div>
+
+  <div id="scanner" class="overlay hidden">
+    <div class="scan-guide">
+      <div class="corner c1"></div><div class="corner c2"></div><div class="corner c3"></div><div class="corner c4"></div>
+      <div class="scan-line"></div>
+    </div>
+    <div class="scan-text">پوستر جشنواره را در کادر قرار دهید</div>
+  </div>
+
+  <div id="success" class="overlay hidden">
+    <div class="success-pill">✓ پوستر شناسایی شد</div>
+  </div>
+
+  <div id="videoPanel" class="video-panel hidden">
+    <div class="video-card glass">
+      <button id="closeVideo" class="close" aria-label="بستن">×</button>
+      <div class="video-title">پیام ریاست آموزش و پرورش ناحیه یک اهواز</div>
+      <video id="sakiVideo" playsinline webkit-playsinline preload="metadata" controls>
+        <source src="assets/saki-message.mp4" type="video/mp4">
+      </video>
+      <div class="video-caption">بیست‌ویکمین جشنواره قرآن، عترت و نماز</div>
+    </div>
+  </div>
+
+  <div id="errorPanel" class="screen hidden">
+    <div class="glass status-card">
+      <h2>دسترسی به دوربین برقرار نشد</h2>
+      <p id="errorText">لطفاً سایت را با HTTPS باز کنید و اجازه دسترسی به دوربین را بدهید.</p>
+      <button id="retryBtn">تلاش دوباره</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
